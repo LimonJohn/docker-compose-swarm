@@ -1,0 +1,8 @@
+Third-party materials
+=====================
+
+The Java application source in `src/services` was provided by School 21 for
+the DO7 assignment. It is included because the Dockerfiles build the images
+from this source. The original application code is not covered by the MIT
+license for the Docker, Compose, Swarm and nginx configuration in this
+repository.

@@ -1,0 +1,18 @@
+# Build artifacts
+**/target/
+*.jar
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Vagrant
+.vagrant/
+.vagrant.d/
+
+# OS
+.DS_Store
+Thumbs.db
